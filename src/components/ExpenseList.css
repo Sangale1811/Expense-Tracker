@@ -1,0 +1,62 @@
+.expense-container {
+  width: 420px;
+  margin: 10px auto;
+  margin-top: -5px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.expense-container h3 {
+  text-align: center;
+  font-size: 18px;
+  margin: 0;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-weight: 600;
+  color: rgb(61, 59, 59);
+}
+
+/* Each item */
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Last item border remove */
+.expense-item:last-child {
+  border-bottom: none;
+}
+
+/* Text */
+.expense-item span {
+  font-size: 15px;
+  color: #333;
+}
+
+.amount {
+  color: black;
+  font-weight: 600;
+}
+
+/* Delete Button */
+.delete-btn {
+  background-color: #ddd;
+  color: #555;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Hover effect */
+.delete-btn:hover {
+  background-color: #ff4d4d;
+  color: white;
+}
